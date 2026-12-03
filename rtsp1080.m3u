@@ -2,124 +2,124 @@
 
 
 
-#EXTINF:-1 group-title="央视频道HD（RTSP）",CCTV1综合
+#EXTINF:-1 group-title="央视频道FHD（RTSP）",CCTV1综合
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000231?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="央视频道HD（RTSP）",CCTV2经济
+#EXTINF:-1 group-title="央视频道FHD（RTSP）",CCTV2经济
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000295?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="央视频道HD（RTSP）",CCTV3综艺
+#EXTINF:-1 group-title="央视频道FHD（RTSP）",CCTV3综艺
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000302?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="央视频道HD（RTSP）",CCTV4中文国际
+#EXTINF:-1 group-title="央视频道FHD（RTSP）",CCTV4中文国际
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000342?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="央视频道HD（RTSP）",CCTV5体育
+#EXTINF:-1 group-title="央视频道FHD（RTSP）",CCTV5体育
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000304?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="央视频道HD（RTSP）",CCTV5+体育赛事
+#EXTINF:-1 group-title="央视频道FHD（RTSP）",CCTV5+体育赛事
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000230?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="央视频道HD（RTSP）",CCTV6电影
+#EXTINF:-1 group-title="央视频道FHD（RTSP）",CCTV6电影
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000305?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="央视频道HD（RTSP）",CCTV7国防军事
+#EXTINF:-1 group-title="央视频道FHD（RTSP）",CCTV7国防军事
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000290?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="央视频道HD（RTSP）",CCTV8电视剧
+#EXTINF:-1 group-title="央视频道FHD（RTSP）",CCTV8电视剧
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000307?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="央视频道HD（RTSP）",CCTV9纪录
+#EXTINF:-1 group-title="央视频道FHD（RTSP）",CCTV9纪录
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000294?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="央视频道HD（RTSP）",CCTV10科教
+#EXTINF:-1 group-title="央视频道FHD（RTSP）",CCTV10科教
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000293?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="央视频道HD（RTSP）",CCTV11戏曲
+#EXTINF:-1 group-title="央视频道FHD（RTSP）",CCTV11戏曲
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000389?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="央视频道HD（RTSP）",CCTV12社会与法
+#EXTINF:-1 group-title="央视频道FHD（RTSP）",CCTV12社会与法
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000292?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="央视频道HD（RTSP）",CCTV13新闻
+#EXTINF:-1 group-title="央视频道FHD（RTSP）",CCTV13新闻
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000387?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="央视频道HD（RTSP）",CCTV14少儿
+#EXTINF:-1 group-title="央视频道FHD（RTSP）",CCTV14少儿
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000291?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="央视频道HD（RTSP）",CCTV15音乐
+#EXTINF:-1 group-title="央视频道FHD（RTSP）",CCTV15音乐
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000388?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="央视频道HD（RTSP）",CCTV16奥林匹克
+#EXTINF:-1 group-title="央视频道FHD（RTSP）",CCTV16奥林匹克
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000448?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="央视频道HD（RTSP）",CCTV17农业农村
+#EXTINF:-1 group-title="央视频道FHD（RTSP）",CCTV17农业农村
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000346?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="央视频道HD（RTSP）",CCTV4K
+#EXTINF:-1 group-title="央视频道FHD（RTSP）",CCTV4K
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000447?AuthInfo=xxx&userid=gf001
 
-#EXTINF:-1 group-title="央视频道HD（RTSP）",CCTV风云音乐
+#EXTINF:-1 group-title="央视频道FHD（RTSP）",CCTV风云音乐
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000399?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="央视频道HD（RTSP）",CCTV怀旧剧场
+#EXTINF:-1 group-title="央视频道FHD（RTSP）",CCTV怀旧剧场
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000401?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="央视频道HD（RTSP）",CCTV高尔夫·网球
+#EXTINF:-1 group-title="央视频道FHD（RTSP）",CCTV高尔夫·网球
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000402?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="央视频道HD（RTSP）",CCTV风云足球
+#EXTINF:-1 group-title="央视频道FHD（RTSP）",CCTV风云足球
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000403?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="央视频道HD（RTSP）",CCTV央视台球
+#EXTINF:-1 group-title="央视频道FHD（RTSP）",CCTV央视台球
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000404?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="央视频道HD（RTSP）",CCTV兵器科技
+#EXTINF:-1 group-title="央视频道FHD（RTSP）",CCTV兵器科技
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000405?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="央视频道HD（RTSP）",CCTV央视文化精品
+#EXTINF:-1 group-title="央视频道FHD（RTSP）",CCTV央视文化精品
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000406?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="央视频道HD（RTSP）",CCTV世界地理
+#EXTINF:-1 group-title="央视频道FHD（RTSP）",CCTV世界地理
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000407?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="央视频道HD（RTSP）",CCTV女性时尚
+#EXTINF:-1 group-title="央视频道FHD（RTSP）",CCTV女性时尚
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000408?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="央视频道HD（RTSP）",CCTV风云剧场
+#EXTINF:-1 group-title="央视频道FHD（RTSP）",CCTV风云剧场
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000409?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="央视频道HD（RTSP）",CCTV第一剧场
+#EXTINF:-1 group-title="央视频道FHD（RTSP）",CCTV第一剧场
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000410?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="央视频道HD（RTSP）",CETV1
+#EXTINF:-1 group-title="央视频道FHD（RTSP）",CETV1
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000363?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="央视频道HD（RTSP）",CETV4
+#EXTINF:-1 group-title="央视频道FHD（RTSP）",CETV4
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000427?AuthInfo=xxx&userid=gf001
 
-#EXTINF:-1 group-title="数字频道HD（RTSP）",动作影院
+#EXTINF:-1 group-title="数字频道FHD（RTSP）",动作影院
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000312?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="数字频道HD（RTSP）",光影欧洲
+#EXTINF:-1 group-title="数字频道FHD（RTSP）",光影欧洲
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000320?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="数字频道HD（RTSP）",快乐垂钓
+#EXTINF:-1 group-title="数字频道FHD（RTSP）",快乐垂钓
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000382?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="数字频道HD（RTSP）",爱上4K
+#EXTINF:-1 group-title="数字频道FHD（RTSP）",爱上4K
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000391?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="数字频道HD（RTSP）",CHC动作电影
+#EXTINF:-1 group-title="数字频道FHD（RTSP）",CHC动作电影
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000392?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="数字频道HD（RTSP）",CHC家庭影院
+#EXTINF:-1 group-title="数字频道FHD（RTSP）",CHC家庭影院
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000393?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="数字频道HD（RTSP）",CHC影迷电影
+#EXTINF:-1 group-title="数字频道FHD（RTSP）",CHC影迷电影
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000394?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="数字频道HD（RTSP）",精彩影视
+#EXTINF:-1 group-title="数字频道FHD（RTSP）",精彩影视
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000396?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="数字频道HD（RTSP）",求索纪录
+#EXTINF:-1 group-title="数字频道FHD（RTSP）",求索纪录
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000397?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="数字频道HD（RTSP）",都市剧场
+#EXTINF:-1 group-title="数字频道FHD（RTSP）",都市剧场
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000412?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="数字频道HD（RTSP）",动漫秀场
+#EXTINF:-1 group-title="数字频道FHD（RTSP）",动漫秀场
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000413?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="数字频道HD（RTSP）",游戏风云
+#EXTINF:-1 group-title="数字频道FHD（RTSP）",游戏风云
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000414?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="数字频道HD（RTSP）",金色学堂
+#EXTINF:-1 group-title="数字频道FHD（RTSP）",金色学堂
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000416?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="数字频道HD（RTSP）",法治天地
+#EXTINF:-1 group-title="数字频道FHD（RTSP）",法治天地
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000417?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="数字频道HD（RTSP）",生活时尚
+#EXTINF:-1 group-title="数字频道FHD（RTSP）",生活时尚
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000418?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="数字频道HD（RTSP）",乐游
+#EXTINF:-1 group-title="数字频道FHD（RTSP）",乐游
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000419?AuthInfo=xxx&userid=gf001
 
-#EXTINF:-1 group-title="重庆地方HD（RTSP）",重庆新闻
+#EXTINF:-1 group-title="重庆地方FHD（RTSP）",重庆新闻
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000367?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="重庆地方HD（RTSP）",重庆红岩文化
+#EXTINF:-1 group-title="重庆地方FHD（RTSP）",重庆红岩文化
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000369?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="重庆地方HD（RTSP）",重庆文体娱乐
+#EXTINF:-1 group-title="重庆地方FHD（RTSP）",重庆文体娱乐
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000370?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="重庆地方HD（RTSP）",重庆汽摩
+#EXTINF:-1 group-title="重庆地方FHD（RTSP）",重庆汽摩
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000371?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="重庆地方HD（RTSP）",重庆影视剧
+#EXTINF:-1 group-title="重庆地方FHD（RTSP）",重庆影视剧
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000372?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="重庆地方HD（RTSP）",重庆红叶
+#EXTINF:-1 group-title="重庆地方FHD（RTSP）",重庆红叶
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000373?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="重庆地方HD（RTSP）",重庆少儿
+#EXTINF:-1 group-title="重庆地方FHD（RTSP）",重庆少儿
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000374?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="重庆地方HD（RTSP）",重庆社会与法
+#EXTINF:-1 group-title="重庆地方FHD（RTSP）",重庆社会与法
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000375?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="重庆地方HD（RTSP）",重庆新农村
+#EXTINF:-1 group-title="重庆地方FHD（RTSP）",重庆新农村
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000376?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="重庆地方HD（RTSP）",重庆移动
+#EXTINF:-1 group-title="重庆地方FHD（RTSP）",重庆移动
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000446?AuthInfo=xxx&userid=gf001
 
 
@@ -128,80 +128,80 @@ rtsp://123.147.112.150:554/04000001/01000000004000000000000000000446?AuthInfo=xx
 
 
 
-#EXTINF:-1 group-title="卫视频道HD（RTSP）",重庆卫视
+#EXTINF:-1 group-title="卫视频道FHD（RTSP）",重庆卫视
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000365?AuthInfo=xxx&userid=gf001
 
 
 
-#EXTINF:-1 group-title="卫视频道HD（RTSP）",山西卫视
+#EXTINF:-1 group-title="卫视频道FHD（RTSP）",山西卫视
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000179?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="卫视频道HD（RTSP）",青海卫视
+#EXTINF:-1 group-title="卫视频道FHD（RTSP）",青海卫视
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000182?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="卫视频道HD（RTSP）",海南卫视
+#EXTINF:-1 group-title="卫视频道FHD（RTSP）",海南卫视
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000190?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="卫视频道HD（RTSP）",广西卫视
+#EXTINF:-1 group-title="卫视频道FHD（RTSP）",广西卫视
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000191?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="卫视频道HD（RTSP）",云南卫视
+#EXTINF:-1 group-title="卫视频道FHD（RTSP）",云南卫视
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000208?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="卫视频道HD（RTSP）",广东卫视
+#EXTINF:-1 group-title="卫视频道FHD（RTSP）",广东卫视
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000221?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="卫视频道HD（RTSP）",湖北卫视
+#EXTINF:-1 group-title="卫视频道FHD（RTSP）",湖北卫视
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000222?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="卫视频道HD（RTSP）",天津卫视
+#EXTINF:-1 group-title="卫视频道FHD（RTSP）",天津卫视
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000223?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="卫视频道HD（RTSP）",浙江卫视
+#EXTINF:-1 group-title="卫视频道FHD（RTSP）",浙江卫视
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000224?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="卫视频道HD（RTSP）",江苏卫视
+#EXTINF:-1 group-title="卫视频道FHD（RTSP）",江苏卫视
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000225?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="卫视频道HD（RTSP）",深圳卫视
+#EXTINF:-1 group-title="卫视频道FHD（RTSP）",深圳卫视
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000226?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="卫视频道HD（RTSP）",黑龙江卫视
+#EXTINF:-1 group-title="卫视频道FHD（RTSP）",黑龙江卫视
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000227?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="卫视频道HD（RTSP）",湖南卫视
+#EXTINF:-1 group-title="卫视频道FHD（RTSP）",湖南卫视
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000228?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="卫视频道HD（RTSP）",北京卫视
+#EXTINF:-1 group-title="卫视频道FHD（RTSP）",北京卫视
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000229?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="卫视频道HD（RTSP）",东方卫视
+#EXTINF:-1 group-title="卫视频道FHD（RTSP）",东方卫视
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000232?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="卫视频道HD（RTSP）",辽宁卫视
+#EXTINF:-1 group-title="卫视频道FHD（RTSP）",辽宁卫视
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000260?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="卫视频道HD（RTSP）",山东卫视
+#EXTINF:-1 group-title="卫视频道FHD（RTSP）",山东卫视
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000261?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="卫视频道HD（RTSP）",安徽卫视
+#EXTINF:-1 group-title="卫视频道FHD（RTSP）",安徽卫视
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000296?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="卫视频道HD（RTSP）",贵州卫视
+#EXTINF:-1 group-title="卫视频道FHD（RTSP）",贵州卫视
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000340?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="卫视频道HD（RTSP）",河北卫视
+#EXTINF:-1 group-title="卫视频道FHD（RTSP）",河北卫视
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000341?AuthInfo=xxx&userid=gf001
 
-#EXTINF:-1 group-title="卫视频道HD（RTSP）",四川卫视
+#EXTINF:-1 group-title="卫视频道FHD（RTSP）",四川卫视
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000377?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="卫视频道HD（RTSP）",江西卫视
+#EXTINF:-1 group-title="卫视频道FHD（RTSP）",江西卫视
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000378?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="卫视频道HD（RTSP）",福建卫视
+#EXTINF:-1 group-title="卫视频道FHD（RTSP）",福建卫视
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000379?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="卫视频道HD（RTSP）",吉林卫视
+#EXTINF:-1 group-title="卫视频道FHD（RTSP）",吉林卫视
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000390?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="卫视频道HD（RTSP）",河南卫视
+#EXTINF:-1 group-title="卫视频道FHD（RTSP）",河南卫视
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000423?AuthInfo=xxx&userid=gf001
 
 
 
-#EXTINF:-1 group-title="卫视频道HD（RTSP）",山东教育
+#EXTINF:-1 group-title="卫视频道FHD（RTSP）",山东教育
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000428?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="卫视频道HD（RTSP）",甘肃卫视
+#EXTINF:-1 group-title="卫视频道FHD（RTSP）",甘肃卫视
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000429?AuthInfo=xxx&userid=gf001
 
-#EXTINF:-1 group-title="卫视频道HD（RTSP）",新疆卫视
+#EXTINF:-1 group-title="卫视频道FHD（RTSP）",新疆卫视
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000433?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="卫视频道HD（RTSP）",兵团卫视
+#EXTINF:-1 group-title="卫视频道FHD（RTSP）",兵团卫视
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000435?AuthInfo=xxx&userid=gf001
 
-#EXTINF:-1 group-title="卫视频道HD（RTSP）",宁夏卫视
+#EXTINF:-1 group-title="卫视频道FHD（RTSP）",宁夏卫视
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000442?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="卫视频道HD（RTSP）",内蒙古卫视
+#EXTINF:-1 group-title="卫视频道FHD（RTSP）",内蒙古卫视
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000444?AuthInfo=xxx&userid=gf001
-#EXTINF:-1 group-title="卫视频道HD（RTSP）",陕西卫视
+#EXTINF:-1 group-title="卫视频道FHD（RTSP）",陕西卫视
 rtsp://123.147.112.150:554/04000001/01000000004000000000000000000445?AuthInfo=xxx&userid=gf001
 
 
